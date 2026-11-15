@@ -40,7 +40,8 @@ Ramirez:
   synopsis: 'Dr. Cesar Ramirez is a postdoctoral researcher working on the Cell-Free Systems Toward Increased Range of Use-Inspired Applications (CFIRE) initiative. Cesar received a B.S. in Biomedical Engineering from the University at Buffalo and obtained a Ph.D. in Biomedical Engineering from Rutgers University. His current research focuses on process design, techno-economic analysis (TEA), and market survey/analyses of cell-free systems.
 
    <br><br> <strong>
-        [Google Scholar](https://scholar.google.com/citations?user=WoTovo8AAAAJ&hl=en)
+        [Google Scholar](https://scholar.google.com/citations?user=WoTovo8AAAAJ&hl=en) &nbsp; | &nbsp;
+        [LinkedIn](https://www.linkedin.com/in/cesar-ramirez-phd-238294188)
         </strong>'
   image_width: 60%
 
