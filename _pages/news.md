@@ -11,6 +11,10 @@ header:
 <summary><h3>2026</h3></summary>
 <div markdown="1">
 
+**[Nov. 2026]** We had a big show at the 2026 AIChE Annual Meeting!
+{: .notice--yellow}
+<img src='/images/news/2026-11_aiche.png' alt='Li group at AIChE 2026' width='100%' id='image'>
+
 **[Oct. 2026]** [**Ali**](/members#graduate-students) was awarded the Rutgers Climate and Energy Institute's [student travel grant](https://rcei.rutgers.edu/resources/student-support-program/) for his upcoming trip to the [2026 AIChE Annual Meeting](https://www.aiche.org/conferences/aiche-annual-meeting/2026) on Nov. 8-12, in Minneapolis. Congrats Ali!
 {: .notice--green}
 
