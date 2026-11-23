@@ -32,6 +32,9 @@ header:
 {: .notice--green}
 <img src='/images/news/2026-05_openair_challenge.png' alt='OpenAir Carbon Removal Challenge 2026' width='80%' id='image'>
 
+**[May 2026]** [**Charlotte**](/members#undergraduate-researchers) won the ACS Division of Environmental Chemistry (ENVR) [Undergraduate Award](https://acsenvr.com/awards-overview/undergraduate-student-awards/envr-undergraduate-award/), congrats Charlotte!
+{: .notice--green}
+
 **[Apr. 2026]** [Rutgers Day](https://newbrunswick.rutgers.edu/rutgers-day) is here again! Thanks to [**Charlotte**](/members#undergraduate-researchers), [**Shirui**](/members#graduate-students), [**Yu**](/members#graduate-students), [**Nizam**](/members#graduate-students), and [**Basil**](/members#graduate-students) who helped run the show!
 {: .notice--yellow}
 <img src='/images/news/2026-04-25_rutgers_day.png' alt='Rutgers Day 2026' width='100%' id='image'>
